@@ -1,0 +1,90 @@
+/* General body style */
+body {
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+  margin: 0;
+  padding: 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Container */
+.con {
+  max-width: 600px;
+  width: 100%;
+  background: #fff;
+  padding: 20px;
+  margin: 10px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Search input */
+input[type="text"] {
+  width: 90%;
+  padding: 10px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+input[type="text"]:focus {
+  border-color: #4f46e5; 
+  outline: none;
+  box-shadow: 0 0 5px rgba(79, 70, 229, 0.4);
+}
+
+/* Checkbox */
+label {
+  font-size: 14px;
+  color: #333;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  margin-right: 8px;
+  transform: scale(1.2);
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  padding: 10px;
+  text-align: left;
+  font-size: 14px;
+}
+
+th {
+  background: #f3f4f6;
+  font-weight: bold;
+}
+
+tr:nth-child(even) td {
+  background: #fafafa;
+}
+
+tr:hover td {
+  background: #eef2ff; 
+}
+
+/* Category row */
+th[colspan="2"] {
+  background: #e0e7ff; 
+  color: #1e3a8a;      
+  font-size: 15px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+
+td span {
+  color: red;
+  font-weight: bold;
+}
